@@ -1,0 +1,8 @@
+Edge TPU Compiler version 16.0.384591198
+Input: ./synthetic_models/tflite/depthwise_conv2d_only.tflite
+Output: ./synthetic_models/edgetpu/depthwise_conv2d_only_edgetpu.tflite
+
+Operator                       Count      Status
+
+QUANTIZE                       2          Mapped to Edge TPU
+DEPTHWISE_CONV_2D              1          Mapped to Edge TPU
